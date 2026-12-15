@@ -62,7 +62,7 @@ struct le_path_api {
 		// `close` will be turned into cubic bezier instructions.
 		void ( *hobby )( le_path_o* self );
 
-		// Apply hobby algorithm onto path - any instructions apart from `moveto` and
+		// Apply natural cubic spline algorithm onto path - any instructions apart from `moveto` and
 		// `close` will be turned into cubic bezier instructions.
 		void ( *natural_cubic )( le_path_o* self );
 
