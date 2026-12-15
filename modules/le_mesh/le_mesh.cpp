@@ -1103,7 +1103,6 @@ static void le_mesh_debug_draw_meshes( le_mesh_debug_draw_data_t* meshes, size_t
 		auto   closure               = ( mesh_draw_capture_t* )user_data;
 		size_t previous_binding_hash = 0;
 		le_mesh_o* previous_mesh         = nullptr;
-		encoder.setLineWidth( 1 );
 		for ( auto m = closure->items; m != closure->items + closure->num_items; m++ ) {
 
 			if ( m->mesh == nullptr ) {
